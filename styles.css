@@ -22,7 +22,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offs
 .eyebrow{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--brass-d);margin:0 0 .8rem}
 section{padding:clamp(2.8rem,6vw,5rem) 0}
 .hero{padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(3rem,6vw,5rem)}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
 .hero h1 em{font-style:italic;color:var(--brass-d)}.lead{font-size:1.15rem;color:#2c3a4b;max-width:34em}
 .plate{display:inline-flex;align-items:baseline;gap:.7rem;background:var(--navy);color:#fff;text-decoration:none;border:2px solid var(--brass);border-radius:12px;padding:.55rem 1.1rem;box-shadow:0 0 0 4px var(--navy),0 0 0 5px var(--brass-l)}
 .plate small{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-l);font-weight:700}.plate strong{font-family:Fraunces,Georgia,serif;font-size:1.65rem;letter-spacing:.02em}
@@ -36,7 +36,7 @@ section{padding:clamp(2.8rem,6vw,5rem) 0}
 .dish{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
 .dish img{aspect-ratio:16/10;object-fit:cover;width:100%}.dish div{padding:1.2rem 1.4rem 1.5rem}.dish h3{margin-bottom:.3em}.dish p{color:var(--mute);margin:0 0 .6rem}.dish .go{font-weight:800;color:var(--brass-d)}
 .dish:hover{border-color:var(--brass)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.8rem,4vw,4rem);align-items:center}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.8rem,4vw,4rem);align-items:center}
 .sand{background:var(--sand)}
 .band{background:var(--navy);color:#e9edf3;text-align:center;border-top:1px solid var(--brass)}.band h2{color:#fff}.band p{max-width:38em;margin-inline:auto;color:#cdd6e2}.band .cta-row{justify-content:center}
 .band .btn-call{background:var(--brass);border-color:var(--brass);color:var(--ink)!important}.band .btn-book{color:#fff!important;border-color:var(--brass-l)}
