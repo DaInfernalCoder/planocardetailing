@@ -1,0 +1,12 @@
+.DS_Store
+.vercel
+node_modules/
+.wrangler/
+_pick/
+GMB-INFO.txt
+SOURCES.txt
+logo/
+cover-photos/
+business-photos/
+product-photos/
+storefront-photo/
