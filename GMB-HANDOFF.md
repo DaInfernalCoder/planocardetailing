@@ -1,4 +1,4 @@
-# Plano Premier Mobile Car Detailing — handoff
+# Plano Pristine Mobile Car Detailing — handoff
 
 - Site: https://planocardetailing.us (Worker `planocardetailing`, repo DaInfernalCoder/planocardetailing)
 - Booking: https://planocardetailing.us/scheduling
